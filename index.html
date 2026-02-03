@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mohan Kumar A | Portfolio</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<style>
+  body {
+    background: radial-gradient(circle at top, #111827, #020617);
+  }
+  .glass {
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .active {
+    background: #facc15;
+    color: black;
+  }
+</style>
+</head>
+
+<body class="text-white min-h-screen">
+
+<div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 lg:grid-cols-4 gap-8">
+
+  <!-- PROFILE -->
+  <aside class="glass rounded-2xl p-6 flex flex-col items-center">
+    <img src="profile.jpg" class="rounded-full w-36 h-36 object-cover mb-4" />
+
+    <h2 class="text-xl font-bold">Mohan Kumar A</h2>
+
+    <span class="mt-2 px-4 py-1 rounded-full bg-yellow-400 text-black text-sm">
+      Software Developer
+    </span>
+
+    <div class="mt-6 w-full space-y-4 text-sm">
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-envelope text-yellow-400"></i>
+        <span>anujray9845@gmail.com</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-location-dot text-yellow-400"></i>
+        <span>Bangalore, India</span>
+      </div>
+    </div>
+
+    <div class="flex gap-6 mt-6 text-xl">
+      <a href="https://github.com/MOHAN955239" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/mohan-kumar-a-2956002b8" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="lg:col-span-3 glass rounded-2xl p-8">
+
+    <!-- NAV -->
+    <nav class="flex gap-3 mb-8 bg-black/40 p-2 rounded-full w-fit">
+      <button class="tab px-4 py-2 rounded-full" onclick="showTab('about', this)">About</button>
+      <button class="tab px-4 py-2 rounded-full" onclick="showTab('skills', this)">Skills</button>
+      <button class="tab active px-4 py-2 rounded-full" onclick="showTab('resume', this)">Resume</button>
+      <button class="tab px-4 py-2 rounded-full" onclick="showTab('experience', this)">Experience</button>
+      <button class="tab px-4 py-2 rounded-full" onclick="showTab('projects', this)">Projects</button>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="content hidden">
+      <h1 class="text-3xl font-bold mb-2">About Me</h1>
+      <div class="w-10 h-1 bg-yellow-400 mb-6"></div>
+
+      <p class="text-gray-300 leading-relaxed mb-4">
+        I am a Computer Science undergraduate at Dayananda Sagar University (2022–2026) with a strong foundation
+        in Data Structures and Algorithms, Java programming, and core computer science principles.
+      </p>
+
+      <p class="text-gray-300 leading-relaxed mb-4">
+        I have hands-on experience in full-stack web development using HTML, CSS, JavaScript, ReactJS,
+        NodeJS, ExpressJS, and databases such as MySQL and MongoDB. I enjoy building clean, responsive,
+        and scalable web applications.
+      </p>
+
+      <p class="text-gray-300 leading-relaxed">
+        Along with web development, I have worked on machine learning–based prediction projects and
+        automation assignments. I am passionate about problem-solving, writing maintainable code,
+        and continuously improving my technical skills to build real-world software solutions.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="content hidden">
+      <h1 class="text-3xl font-bold mb-2">Skills</h1>
+      <div class="w-10 h-1 bg-yellow-400 mb-8"></div>
+
+      <h2 class="text-xl font-semibold mb-4 text-yellow-400">Languages</h2>
+      <div class="grid grid-cols-3 md:grid-cols-6 gap-6 mb-10 text-center">
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-java text-4xl mb-2"></i><p>Java</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-python text-4xl mb-2"></i><p>Python</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-solid fa-c text-4xl mb-2"></i><p>C</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-html5 text-4xl mb-2"></i><p>HTML</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-css3-alt text-4xl mb-2"></i><p>CSS</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-js text-4xl mb-2"></i><p>JavaScript</p></div>
+      </div>
+
+      <h2 class="text-xl font-semibold mb-4 text-yellow-400">Frameworks</h2>
+      <div class="grid grid-cols-3 md:grid-cols-5 gap-6 mb-10 text-center">
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-react text-4xl mb-2"></i><p>ReactJS</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-node-js text-4xl mb-2"></i><p>NodeJS</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-solid fa-server text-4xl mb-2"></i><p>ExpressJS</p></div>
+      </div>
+
+      <h2 class="text-xl font-semibold mb-4 text-yellow-400">Databases & Tools</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="glass p-4 rounded-xl"><i class="fa-solid fa-database text-4xl mb-2"></i><p>MySQL</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-solid fa-leaf text-4xl mb-2"></i><p>MongoDB</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-github text-4xl mb-2"></i><p>GitHub</p></div>
+        <div class="glass p-4 rounded-xl"><i class="fa-brands fa-linux text-4xl mb-2"></i><p>Linux</p></div>
+      </div>
+    </section>
+
+    <!-- RESUME (DEFAULT VISIBLE) -->
+    <section id="resume" class="content">
+      <h1 class="text-3xl font-bold mb-2">Resume</h1>
+      <div class="w-10 h-1 bg-yellow-400 mb-6"></div>
+
+      <iframe src="resume.pdf" class="w-full h-[520px] rounded-xl bg-black"></iframe>
+
+      <a href="resume.pdf" download class="inline-block mt-4 bg-yellow-400 text-black px-4 py-2 rounded">
+        Download Resume
+      </a>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="content hidden">
+      <h1 class="text-3xl font-bold mb-2">Experience</h1>
+      <div class="w-10 h-1 bg-yellow-400 mb-6"></div>
+
+      <div class="glass p-6 rounded-xl">
+        <h3 class="text-yellow-400 font-semibold">Development Intern – Oasis Infobyte</h3>
+        <p class="text-sm text-gray-400">July 2024 – August 2024</p>
+        <p class="mt-2 text-gray-300">
+          Worked on responsive web development, UI improvements, and SEO optimization.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="content hidden">
+      <h1 class="text-3xl font-bold mb-2">Projects</h1>
+      <div class="w-10 h-1 bg-yellow-400 mb-6"></div>
+
+      <div class="space-y-6">
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Imagine Text</h3><p class="text-gray-400">Image-to-text extraction.</p><a href="https://github.com/MOHAN955239/Imagine_text" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Blogging Website</h3><p class="text-gray-400">Full-stack blogging platform.</p><a href="https://github.com/MOHAN955239/bloging-website" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Crop Yield Prediction</h3><p class="text-gray-400">ML-based crop yield system.</p><a href="https://github.com/MOHAN955239/Crop_yield_production" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Stock Price Prediction</h3><p class="text-gray-400">Stock forecasting using ML.</p><a href="https://github.com/MOHAN955239/Stock-price-prediction" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">E-Commerce Website</h3><p class="text-gray-400">Frontend e-commerce UI.</p><a href="https://github.com/MOHAN955239/E-Commerce-website" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Currency Exchange Rate Prediction</h3><p class="text-gray-400">Currency trend prediction.</p><a href="https://github.com/MOHAN955239/Currency_exchange-_rate_prediction" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Automation Anywhere Assignment</h3><p class="text-gray-400">RPA workflows.</p><a href="https://github.com/MOHAN955239/automation_anywhere_assignment" target="_blank" class="text-yellow-400">Explore</a></div>
+        <div class="glass p-6 rounded-xl"><h3 class="font-bold">Formi Assignment</h3><p class="text-gray-400">Web UI assignment.</p><a href="https://github.com/MOHAN955239/FORMI_ASSIGNMMENT" target="_blank" class="text-yellow-400">Explore</a></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.content').forEach(c => c.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
